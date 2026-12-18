@@ -50,7 +50,7 @@ Das Ergebnis ist eine **zu 100 % reproduzierbare Zero-Touch-PowerShell-Lösung**
 | `Whitepaper_EN.pdf` | Complete technical documentation & research journey (English) |
 | `Whitepaper_DE.pdf` | Vollständige technische Dokumentation & Forschungsreise (Deutsch) |
 | `QuickLaunch_LIVE-Synthesis_and_HotReload.ps1` | Standalone PowerShell script: dynamically reads all system values and injects the stream live |
-| `QuickLaunch_Modification_and_HotReload.ps1` | Alternative script: modifies a template `.reg` file with live system values |
+| `QuickLaunchBackup_Modification_and_HotReload.ps1` | Alternative script: modifies a template `.reg` file with live system values |
 | `QuickLaunchBackup.reg` | Template registry export for the backup-based method |
 
 ---
