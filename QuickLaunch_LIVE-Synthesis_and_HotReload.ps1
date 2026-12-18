@@ -57,7 +57,7 @@ $QlFtCreationTime = $InfoQuickLaunchPath.CreationTimeUtc.ToFileTime() # UTC Crea
 $QlFtCreationTimeBytes = [System.BitConverter]::GetBytes($QlFtCreationTime) # Konvertiert Datum und Uhrzeit in ein Byte-Array im Little-Endian Format.
 $QlFtCreationTimeHEX = ([System.BitConverter]::ToString($QlFtCreationTimeBytes) -replace '-' , ',').ToLower() # Paarweise in HEX-Wert konvertieren (mit Komma getrennt, passend für Registry-Dateien)
 
-# 14. FILETIME-Zeitstempel > Letzten UTC Zugriffzeitpunkt (AccesTime) auf den QuickLaunch Ordner auslesen.
+# 14. FILETIME-Zeitstempel > Letzten UTC Zugriffzeitpunkt (AccessTime) auf den QuickLaunch Ordner auslesen.
 $QlFtAccessTime = $InfoQuickLaunchPath.LastAccessTimeUtc.ToFileTime() # UTC AccessTime auslesen
 $QlFtAccessTimeBytes = [System.BitConverter]::GetBytes($QlFtAccessTime) # Konvertiert Datum und Uhrzeit in ein Byte-Array im Little-Endian Format.
 $QlFtAccessTimeHEX = ([System.BitConverter]::ToString($QlFtAccessTimeBytes) -replace '-' , ',').ToLower() # Paarweise in HEX-Wert konvertieren (mit Komma getrennt, passend für Registry-Dateien)

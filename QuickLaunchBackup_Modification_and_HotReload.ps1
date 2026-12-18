@@ -80,7 +80,7 @@ if (Test-Path $RegFilePath) {
 	$QlFtWriteTimeBytes = [System.BitConverter]::GetBytes($QlFtWriteTime) # Konvertiert Datum und Uhrzeit in ein Byte-Array im Little-Endian Format.
 	$QlFtWriteTimeHEX = ($QlFtWriteTimeBytes | ForEach-Object { "{0:x2}" -f $_ }) -join "," # Paarweise in HEX-Wert konvertieren (mit Komma getrennt, passend für Registry-Dateien)
 
-	# FILETIME-Zeitstempel > Letzten UTC Zugriffzeitpunkt (AccesTime) auf den QuickLaunch Ordner auslesen.
+	# FILETIME-Zeitstempel > Letzten UTC Zugriffzeitpunkt (AccessTime) auf den QuickLaunch Ordner auslesen.
 	$QlFtAccessTime = $InfoQuickLaunchPath.LastAccessTimeUtc.ToFileTime() # UTC AccessTime auslesen
 	$QlFtAccessTimeBytes = [System.BitConverter]::GetBytes($QlFtAccessTime) # Konvertiert Datum und Uhrzeit in ein Byte-Array im Little-Endian Format.
 	$QlFtAccessTimeHEX = ($QlFtAccessTimeBytes | ForEach-Object { "{0:x2}" -f $_ }) -join "," # Paarweise in HEX-Wert konvertieren (mit Komma getrennt, passend für Registry-Dateien)
